@@ -1,0 +1,18 @@
+# Core LangChain & Utilities
+langchain
+langchain-community
+langchain-core
+python-dotenv
+
+# Google Gemini Integration
+google-generativeai
+langchain-google-genai
+
+# Hugging Face Integration
+huggingface_hub
+langchain-huggingface
+
+# Groq Integration
+groq
+langchain-groq
+langchain_huggingface
